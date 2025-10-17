@@ -1,5 +1,14 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@theme {
-  --font-family-montserrat: "Montserrat", sans-serif;
+
+body{
+  background-color: black;
+  color: #f9f9f9;
 }
+
+/* @theme {
+  --font-family-montserrat: "Montserrat", sans-serif;
+
+} */
